@@ -22,6 +22,7 @@
 | :---: | :--- | :--- |
 | **1** | [**Introducción a Linux**](1.md) | Historia, filosofía del software libre, arquitectura del sistema y distribución Debian. |
 | **2** | [**Resumen de comandos básicos de Linux**](2.md) | Navegación por directorios, gestión de archivos, permisos y utilidades de terminal. |
+| **3** | [**Práctica 1: Repaso de Linux**](3.md) | Instalación de Debian, SSH, gestión de usuarios, `.bashrc`, copias de seguridad, filtros, Apache y repositorios. |
 
 ---
 
