@@ -17,6 +17,10 @@
 * *Tooplate*. Plantillas web empleadas en el despliegue sobre Apache (paquetes `2170_aperture` y `2103_central`, disponibles en https://www.tooplate.com/).
 * *Free Website Templates*. Referencia mencionada en el ejemplo de descarga mediante `wget` (https://freewebsitetemplates.com/).
 
+### Herramientas de Inteligencia Artificial consultadas
+* **Google.** *Gemini* [Modelo de inteligencia artificial generativa]. Consultado como asistente de apoyo para la redacción y estructuración de la documentación en Markdown, comparativa de comandos (`apt` frente a `dnf`) y resolución de incidencias en máquinas virtuales (VirtualBox y Rocky Linux). Disponible en: https://gemini.google.com/
+* **Anthropic.** *Claude* [Modelo de inteligencia artificial generativa]. Consultado como herramienta de apoyo para la revisión de contenidos técnicos, síntesis de apuntes y contraste de comandos en entornos GNU/Linux. Disponible en: https://claude.ai/
+
 ---
 
 [Volver al README](README.md)
