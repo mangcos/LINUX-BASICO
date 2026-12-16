@@ -23,9 +23,12 @@
 | **1** | [**Introducción a Linux**](1.md) | Historia, filosofía del software libre, arquitectura del sistema y distribución Debian. |
 | **2** | [**Resumen de comandos básicos de Linux**](2.md) | Navegación por directorios, gestión de archivos, permisos y utilidades de terminal. |
 | **3** | [**Práctica 1: Repaso de Linux**](3.md) | Instalación de Debian, SSH, gestión de usuarios, `.bashrc`, copias de seguridad, filtros, Apache y repositorios. |
+| **4** | [**Rocky Linux**](4.md) | Introducción, entorno, gestión de paquetes con `dnf` frente a Debian/Ubuntu y consulta de repositorios. |
+| **5** | [**Bibliografía**](5.md) | Fuentes documentales de la práctica, sistemas y herramientas empleadas y recursos web consultados. |
 
 ---
 
 <p align="center">
   <img src="img/Deb-Lin.jpg" alt="Debian y Tux" width="85%">
 </p>
+
